@@ -109,7 +109,7 @@ USB/IPA-копии. Сохраните существующий Jim и его и
   <tr><td align="center"><strong>Компактная переписка</strong></td><td align="center"><strong>Смайлики</strong></td></tr>
   <tr>
     <td align="center" width="50%"><img src="images/contacts.png" width="280" alt="Контакты, аватары и X-статусы в Jim"></td>
-    <td align="center" width="50%"><img src="images/photos.png" width="280" alt="Фотография в переписке Jim и сохранённый текстовый черновик"></td>
+    <td align="center" width="50%"><img src="images/photo-chat.png" width="280" alt="Фотография горного озера в переписке Jim Classic"></td>
   </tr>
   <tr><td align="center"><strong>Контакты и статусы</strong></td><td align="center"><strong>Переписка и фотографии</strong></td></tr>
 </table>
